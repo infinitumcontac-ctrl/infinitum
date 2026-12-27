@@ -177,9 +177,22 @@
       const cards = Array.from(featuredSlider.querySelectorAll('.fcard'));
       const dots = featuredDots ? Array.from(featuredDots.querySelectorAll('.dot-btn')) : [];
 
+      let activeIndex = 0;
+
       function setActive(index) {
+        activeIndex = index;
         cards.forEach(function (c, i) { c.classList.toggle('is-active', i === index); });
         dots.forEach(function (d, i) { d.classList.toggle('is-active', i === index); });
+      }
+
+      function goTo(index) {
+        const card = cards[index];
+        if (!card) return;
+        setActive(index);
+        featuredSlider.scrollTo({
+          left: card.offsetLeft - (featuredSlider.clientWidth - card.offsetWidth) / 2,
+          behavior: reduceMotion ? 'auto' : 'smooth'
+        });
       }
 
       let scrollTimeout;
@@ -194,20 +207,70 @@
             const dist = Math.abs(cardCenter - center);
             if (dist < minDist) { minDist = dist; closest = i; }
           });
-          setActive(closest);
-        }, 80);
+          if (closest !== activeIndex) setActive(closest);
+        }, 120);
       }, { passive: true });
 
       dots.forEach(function (dot, i) {
         dot.addEventListener('click', function () {
-          const card = cards[i];
-          if (!card) return;
-          featuredSlider.scrollTo({
-            left: card.offsetLeft - (featuredSlider.clientWidth - card.offsetWidth) / 2,
-            behavior: 'smooth'
-          });
+          if (cards[i]) {
+            goTo(i);
+            restartAutoplay();
+          }
         });
       });
+
+      /* Reproducción automática: avanza cada 5 segundos en bucle */
+      let autoplayTimer = null;
+      const AUTOPLAY_DELAY = 5000;
+      let isPaused = false;
+
+      function stopAutoplay() {
+        if (autoplayTimer) {
+          clearInterval(autoplayTimer);
+          autoplayTimer = null;
+        }
+      }
+
+      function startAutoplay() {
+        if (reduceMotion || isPaused || autoplayTimer) return;
+        autoplayTimer = setInterval(function () {
+          goTo((activeIndex + 1) % cards.length);
+        }, AUTOPLAY_DELAY);
+      }
+
+      function restartAutoplay() {
+        stopAutoplay();
+        startAutoplay();
+      }
+
+      if (!reduceMotion) {
+        startAutoplay();
+
+        featuredSlider.addEventListener('pointerenter', function () {
+          isPaused = true;
+          stopAutoplay();
+        });
+        featuredSlider.addEventListener('pointerleave', function () {
+          isPaused = false;
+          startAutoplay();
+        });
+        featuredSlider.addEventListener('focusin', function () {
+          isPaused = true;
+          stopAutoplay();
+        });
+        featuredSlider.addEventListener('focusout', function () {
+          isPaused = false;
+          startAutoplay();
+        });
+        document.addEventListener('visibilitychange', function () {
+          if (document.hidden) {
+            stopAutoplay();
+          } else if (!isPaused) {
+            startAutoplay();
+          }
+        });
+      }
 
       setActive(0);
     }
