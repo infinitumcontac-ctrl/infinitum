@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+  <title id="t">Implementación de infraestructura</title>
+  <desc id="d">Ilustración de servidores, engranaje de configuración y conexiones de red</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121212"/>
+      <stop offset=".55" stop-color="#220a0c"/>
+      <stop offset="1" stop-color="#4d0e13"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="16%" cy="12%" r="60%">
+      <stop offset="0" stop-color="#e21e26" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#e21e26" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="88%" cy="92%" r="55%">
+      <stop offset="0" stop-color="#e21e26" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#e21e26" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".22"/>
+    </pattern>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2b2b" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#161616" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff4750"/>
+      <stop offset="1" stop-color="#b8121a"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".5"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#glow1)"/>
+  <rect width="800" height="600" fill="url(#glow2)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+
+  <circle cx="80" cy="70" r="170" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="2"/>
+  <circle cx="720" cy="530" r="190" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/>
+  <circle cx="690" cy="520" r="130" fill="#e21e26" opacity=".2" filter="url(#soft)"/>
+
+  <!-- Conexiones de red -->
+  <g fill="none" stroke="#ff4750" stroke-opacity=".55" stroke-width="3" stroke-dasharray="7 9" stroke-linecap="round">
+    <path d="M260 210C330 120 440 110 520 150"/>
+    <path d="M262 388C350 470 450 480 540 430"/>
+    <path d="M560 298h96"/>
+  </g>
+
+  <!-- Rack central -->
+  <g filter="url(#shadow)">
+    <rect x="196" y="128" width="286" height="356" rx="22" fill="url(#glass)" stroke="#fff" stroke-opacity=".15" stroke-width="2"/>
+    <rect x="220" y="152" width="238" height="86" rx="12" fill="#0d0d0d" stroke="#fff" stroke-opacity=".08"/>
+    <rect x="220" y="254" width="238" height="86" rx="12" fill="#0d0d0d" stroke="#fff" stroke-opacity=".08"/>
+    <rect x="220" y="356" width="238" height="102" rx="12" fill="#0d0d0d" stroke="#fff" stroke-opacity=".08"/>
+
+    <g fill="#3c3c3c">
+      <rect x="240" y="174" width="76" height="9" rx="4.5"/><rect x="240" y="196" width="52" height="9" rx="4.5"/>
+      <rect x="240" y="276" width="76" height="9" rx="4.5"/><rect x="240" y="298" width="52" height="9" rx="4.5"/>
+    </g>
+    <g>
+      <rect x="240" y="378" width="44" height="58" rx="8" fill="#232323" stroke="#fff" stroke-opacity=".12"/>
+      <rect x="294" y="378" width="44" height="58" rx="8" fill="#232323" stroke="#fff" stroke-opacity=".12"/>
+      <rect x="348" y="378" width="44" height="58" rx="8" fill="#e21e26" fill-opacity=".85"/>
+      <rect x="402" y="378" width="38" height="58" rx="8" fill="#232323" stroke="#fff" stroke-opacity=".12"/>
+      <circle cx="262" cy="404" r="5" fill="#3ddc84"/>
+      <circle cx="316" cy="404" r="5" fill="#3ddc84"/>
+      <circle cx="370" cy="404" r="7" fill="#fff"/>
+      <circle cx="421" cy="404" r="5" fill="#ff4750"/>
+    </g>
+
+    <circle cx="430" cy="182" r="6" fill="#3ddc84"/>
+    <circle cx="448" cy="182" r="6" fill="#e21e26"/>
+    <circle cx="430" cy="284" r="6" fill="#3ddc84"/>
+    <circle cx="448" cy="284" r="6" fill="#e21e26"/>
+    <circle cx="448" cy="302" r="4" fill="#3ddc84"/>
+  </g>
+
+  <!-- Engranaje -->
+  <g transform="translate(556 292)" filter="url(#shadow)">
+    <g fill="url(#red)">
+      <rect x="-13" y="-104" width="26" height="42" rx="9"/>
+      <rect x="-13" y="-104" width="26" height="42" rx="9" transform="rotate(45)"/>
+      <rect x="-13" y="-104" width="26" height="42" rx="9" transform="rotate(90)"/>
+      <rect x="-13" y="-104" width="26" height="42" rx="9" transform="rotate(135)"/>
+      <rect x="-13" y="-104" width="26" height="42" rx="9" transform="rotate(180)"/>
+      <rect x="-13" y="-104" width="26" height="42" rx="9" transform="rotate(225)"/>
+      <rect x="-13" y="-104" width="26" height="42" rx="9" transform="rotate(270)"/>
+      <rect x="-13" y="-104" width="26" height="42" rx="9" transform="rotate(315)"/>
+    </g>
+    <circle r="78" fill="#1d1d1d" stroke="url(#red)" stroke-width="12"/>
+    <circle r="44" fill="#0f0f0f" stroke="#fff" stroke-opacity=".25" stroke-width="6"/>
+    <circle r="16" fill="#e21e26"/>
+  </g>
+
+  <!-- Panel de configuración -->
+  <g filter="url(#shadow)">
+    <rect x="500" y="404" width="226" height="128" rx="18" fill="#181818" stroke="#fff" stroke-opacity=".15" stroke-width="2"/>
+    <g stroke="#fff" stroke-opacity=".18" stroke-width="8" stroke-linecap="round">
+      <path d="M526 440h174"/>
+      <path d="M526 474h174"/>
+      <path d="M526 508h174"/>
+    </g>
+    <g>
+      <circle cx="566" cy="440" r="12" fill="url(#red)" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+      <circle cx="636" cy="474" r="12" fill="url(#red)" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+      <circle cx="592" cy="508" r="12" fill="url(#red)" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Check flotante -->
+  <g filter="url(#shadow)">
+    <circle cx="148" cy="118" r="42" fill="#1b1b1b" stroke="#fff" stroke-opacity=".15" stroke-width="2"/>
+    <circle cx="148" cy="118" r="28" fill="#e21e26"/>
+    <path d="M135 118l9 9 17-19" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Etiqueta de estado -->
+  <g filter="url(#shadow)">
+    <rect x="556" y="150" width="164" height="54" rx="14" fill="#1b1b1b" stroke="#fff" stroke-opacity=".16"/>
+    <circle cx="584" cy="177" r="9" fill="#3ddc84"/>
+    <rect x="604" y="164" width="88" height="9" rx="4.5" fill="#fff" fill-opacity=".5"/>
+    <rect x="604" y="182" width="58" height="8" rx="4" fill="#fff" fill-opacity=".22"/>
+  </g>
+
+  <rect x="28" y="28" width="744" height="544" rx="28" fill="none" stroke="#fff" stroke-opacity=".08"/>
+</svg>
