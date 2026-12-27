@@ -150,6 +150,16 @@
 
       svcCarousel.addEventListener('scroll', normalizeLoop, { passive: true });
 
+      /* La rueda vertical debe hacer scroll en la pagina, no mover el carrusel */
+      svcCarousel.addEventListener('wheel', function (e) {
+        if (e.ctrlKey) return;
+        if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+          e.preventDefault();
+          const unit = e.deltaMode === 1 ? 40 : (e.deltaMode === 2 ? window.innerHeight : 1);
+          window.scrollBy(0, e.deltaY * unit);
+        }
+      }, { passive: false });
+
       let resizeTimer;
       window.addEventListener('resize', function () {
         clearTimeout(resizeTimer);
