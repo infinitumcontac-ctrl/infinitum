@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+  // Añade clase "js" si JS está disponible, para que el CSS sepa si ocultar o no
+    document.documentElement.classList.add('js');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Infinitum · Soporte TI para Empresas y PYMES</title>
+  <meta name="description" content="Soporte TI proactivo para PYMES y empresas. Monitoreo, redes, respaldo y seguridad informática." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <a href="#hero" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 64 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 20C8 11 15 6 22 6c7 0 12 6 16 12s9 16 18 16c7 0 12-5 12-14" stroke="#E21E26" stroke-width="4" stroke-linecap="round"/>
+          <path d="M56 20c0 9-7 14-14 14-7 0-12-6-16-12S17 6 8 6" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span>INFINITUM</span>
+    </a>
+
+    <nav class="nav">
+      <a href="#servicios">Servicios</a>
+      <a href="#casos">Casos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <a href="#contacto" class="header-cta">Agenda tu diagnóstico</a>
+
+    <button class="burger" id="burger" aria-label="Menú">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#servicios">Servicios</a>
+    <a href="#casos">Casos</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#contacto">Contacto</a>
+    <div class="mm-contact">+56 9 8235 5236<br>infinitum.contact@gmail.com</div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-grid"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow"><span class="dot"></span> Soporte TI para empresas y PYMES</div>
+      <h1 class="h-display">
+        <span class="line"><span>Tu empresa</span></span>
+        <span class="line"><span>no debería</span></span>
+        <span class="line"><span><em>detenerse</em> nunca.</span></span>
+      </h1>
+      <p>Monitoreo proactivo, redes, respaldo y seguridad informática. El departamento de TI que tu empresa necesita, sin el costo de uno interno.</p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn btn-primary btn-arrow">
+          Agenda un diagnóstico gratuito
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#servicios" class="btn btn-ghost">Conoce los servicios</a>
+      </div>
+    </div>
+
+    <div class="hero-meta">
+      <span><strong>+56 9 8235 5236</strong></span>
+      <span>Respuesta en menos de 30 min</span>
+      <span>Santiago · Chile</span>
+    </div>
+    <div class="scroll-hint">Scroll</div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Monitoreo 24/7</span><span>Redes y Wi-Fi empresarial</span><span>Respaldo y recuperación</span><span>Seguridad informática</span><span>Soporte remoto</span>
+      <span>Monitoreo 24/7</span><span>Redes y Wi-Fi empresarial</span><span>Respaldo y recuperación</span><span>Seguridad informática</span><span>Soporte remoto</span>
+    </div>
+  </div>
+
+  <!-- INTRO / BRAND -->
+  <section class="section" id="marca">
+    <div class="wrap">
+      <div class="intro-grid">
+        <div class="intro-media reveal-img">
+          <div class="orb"></div><div class="orb"></div><div class="orb"></div>
+          <div class="inf">
+            <svg viewBox="0 0 64 40" fill="none">
+              <path d="M8 20C8 11 15 6 22 6c7 0 12 6 16 12s9 16 18 16c7 0 12-5 12-14" stroke="#E21E26" stroke-width="3" stroke-linecap="round"/>
+              <path d="M56 20c0 9-7 14-14 14-7 0-12-6-16-12S17 6 8 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="intro-copy reveal">
+          <span class="eyebrow">Quiénes somos</span>
+          <h2 class="h-display">El departamento de TI que tu empresa necesita, sin el costo de uno interno.</h2>
+          <p>En Infinitum ayudamos a empresas y PYMES chilenas a mantener su tecnología funcionando: desde el soporte diario hasta la estrategia de infraestructura.</p>
+          <p>Sin contratos eternos, sin tecnicismos innecesarios. Solo soluciones que funcionan y un equipo que responde cuando lo necesitas.</p>
+          <a href="#contacto" class="link-arrow">
+            Hablemos de tu infraestructura
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section services" id="servicios">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Servicios</span>
+          <h2 class="h-display">Todo lo que tu empresa necesita, en un solo lugar.</h2>
+        </div>
+        <div class="carousel-nav">
+          <button class="c-btn" id="prevSvc" aria-label="Anterior">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="c-btn" id="nextSvc" aria-label="Siguiente">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="carousel" id="svcCarousel">
+        <article class="card reveal">
+          <div class="card-media"><div class="ph">Soporte remoto</div></div>
+          <div class="card-body">
+            <span class="tag">01</span>
+            <h3>Soporte remoto</h3>
+            <p>Atención inmediata para tus equipos, correo, impresoras y sistemas. Sin esperas, sin vueltas.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media"><div class="ph">Monitoreo</div></div>
+          <div class="card-body">
+            <span class="tag">02</span>
+            <h3>Monitoreo proactivo</h3>
+            <p>Detectamos problemas antes de que afecten tu operación. 24/7, con alertas y reportes claros.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media"><div class="ph">Redes</div></div>
+          <div class="card-body">
+            <span class="tag">03</span>
+            <h3>Redes y Wi-Fi</h3>
+            <p>Diseño e implementación de redes estables y seguras para oficinas y espacios de trabajo.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media"><div class="ph">Respaldo</div></div>
+          <div class="card-body">
+            <span class="tag">04</span>
+            <h3>Respaldo y recuperación</h3>
+            <p>Protegemos tu información con copias automáticas y planes de recuperación ante desastres.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media"><div class="ph">Seguridad</div></div>
+          <div class="card-body">
+            <span class="tag">05</span>
+            <h3>Seguridad informática</h3>
+            <p>Protección contra malware, phishing y accesos no autorizados, con buenas prácticas y herramientas.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media"><div class="ph">Automatización</div></div>
+          <div class="card-body">
+            <span class="tag">06</span>
+            <h3>Automatización</h3>
+            <p>Optimizamos procesos repetitivos para que tu equipo se enfoque en lo que importa.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASOS DESTACADOS -->
+  <section class="section featured" id="casos">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Casos de éxito</span>
+          <h2 class="h-display">Resultados que se sienten en la operación.</h2>
+        </div>
+        <p>Implementaciones reales en empresas y PYMES chilenas.</p>
+      </div>
+
+      <div class="featured-slider" id="featuredSlider">
+        <article class="fcard is-active">
+          <div class="ph">De 3 horas de caída a 99.9% de disponibilidad</div>
+          <div class="fcard-overlay">
+            <h3>Continuidad para una empresa de servicios</h3>
+            <p>Reestructuramos la red y el respaldo para que la operación no se detuviera.</p>
+            <span class="kpi">99.9% uptime</span>
+          </div>
+        </article>
+        <article class="fcard">
+          <div class="ph">Orden y control en 45 equipos</div>
+          <div class="fcard-overlay">
+            <h3>Estandarización de equipos</h3>
+            <p>Inventario, licencias y configuración uniforme para todo el equipo.</p>
+            <span class="kpi">45 equipos gestionados</span>
+          </div>
+        </article>
+        <article class="fcard">
+          <div class="ph">Respuesta en menos de 30 minutos</div>
+          <div class="fcard-overlay">
+            <h3>Soporte ágil para una PYMES</h3>
+            <p>Un canal directo, sin tickets eternos ni esperas innecesarias.</p>
+            <span class="kpi">-70% tiempos de espera</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="dots" id="featuredDots">
+        <button class="dot-btn is-active" aria-label="Caso 1"></button>
+        <button class="dot-btn" aria-label="Caso 2"></button>
+        <button class="dot-btn" aria-label="Caso 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="section" id="proceso">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Cómo trabajamos</span>
+          <h2 class="h-display">Simple, claro y sin sorpresas.</h2>
+        </div>
+      </div>
+
+      <div class="process-grid">
+        <div class="p-row">
+          <div class="p-media reveal-img"><div class="num-big">01</div><div class="ph">Diagnóstico</div></div>
+          <div class="p-copy reveal">
+            <span class="step-num">01</span>
+            <h3>Diagnóstico</h3>
+            <p>Revisamos tu infraestructura, detectamos riesgos y priorizamos lo que más impacta tu operación.</p>
+          </div>
+        </div>
+        <div class="p-row">
+          <div class="p-media reveal-img"><div class="num-big">02</div><div class="ph">Implementación</div></div>
+          <div class="p-copy reveal">
+            <span class="step-num">02</span>
+            <h3>Implementación</h3>
+            <p>Instalamos, configuramos y ordenamos lo necesario. Te explicamos cada paso en lenguaje simple.</p>
+          </div>
+        </div>
+        <div class="p-row">
+          <div class="p-media reveal-img"><div class="num-big">03</div><div class="ph">Monitoreo continuo</div></div>
+          <div class="p-copy reveal">
+            <span class="step-num">03</span>
+            <h3>Monitoreo continuo</h3>
+            <p>Nos mantenemos atentos para prevenir fallas, resolver incidencias y acompañar tu crecimiento.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT CTA -->
+  <section class="impact">
+    <div class="impact-bg" id="impactBg"></div>
+    <div class="impact-content">
+      <h2 class="h-display reveal">¿Tu empresa está preparada para el próximo incidente?</h2>
+      <p class="reveal">Agenda un diagnóstico gratuito y te mostramos oportunidades concretas de mejora.</p>
+      <a href="#contacto" class="btn btn-ghost reveal">Solicitar evaluación</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2 class="h-display">Lo que más nos preguntan.</h2>
+        </div>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q">¿Atienden empresas pequeñas y PYMES?<span class="faq-icon"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Sí. Trabajamos con empresas de distintos tamaños, desde equipos pequeños hasta oficinas con decenas de equipos. Adaptamos el plan a tu realidad y presupuesto.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Cuánto tardan en responder?<span class="faq-icon"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Nuestro compromiso es responder en menos de 30 minutos en horario hábil, y contar con monitoreo continuo para detectar incidencias antes de que escalen.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Qué incluye el monitoreo?<span class="faq-icon"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Supervisión de servidores, equipos, red y respaldos, con alertas tempranas y reportes periódicos. Así podemos actuar antes de que un problema afecte tu operación.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Hay contrato mínimo?<span class="faq-icon"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Trabajamos con planes mensuales flexibles. Te contamos las condiciones claras desde el inicio, sin letra chica.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Trabajan de forma remota o presencial?<span class="faq-icon"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Ambas. La mayoría de las incidencias se resuelven de forma remota y rápida. Cuando se requiere, coordinamos visitas presenciales.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section contact" id="contacto">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-copy reveal">
+          <span class="eyebrow">Contacto</span>
+          <h2 class="h-display">Hablemos de tu infraestructura.</h2>
+          <p>Cuéntanos qué necesitas y te proponemos un plan claro, sin compromisos.</p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="ic">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span>+56 9 8235 5236</span>
+            </div>
+            <div class="contact-item">
+              <span class="ic">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              </span>
+              <span>infinitum.contact@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="ic">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              </span>
+              <span>@infinitum.contacto</span>
+            </div>
+          </div>
+
+          <a href="mailto:infinitum.contact@gmail.com" class="btn btn-primary btn-arrow">
+            Escríbenos
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="contact-media reveal-img">
+          <svg viewBox="0 0 64 40" fill="none">
+            <path d="M8 20C8 11 15 6 22 6c7 0 12 6 16 12s9 16 18 16c7 0 12-5 12-14" stroke="#E21E26" stroke-width="3" stroke-linecap="round"/>
+            <path d="M56 20c0 9-7 14-14 14-7 0-12-6-16-12S17 6 8 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-mark">
+              <svg viewBox="0 0 64 40" fill="none">
+                <path d="M8 20C8 11 15 6 22 6c7 0 12 6 16 12s9 16 18 16c7 0 12-5 12-14" stroke="#E21E26" stroke-width="4" stroke-linecap="round"/>
+                <path d="M56 20c0 9-7 14-14 14-7 0-12-6-16-12S17 6 8 6" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span>INFINITUM</span>
+          </div>
+          <p>Soluciones informáticas para empresas y PYMES. Soporte que se nota.</p>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Soporte remoto</a></li>
+            <li><a href="#servicios">Monitoreo</a></li>
+            <li><a href="#servicios">Redes</a></li>
+            <li><a href="#servicios">Respaldo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#marca">Quiénes somos</a></li>
+            <li><a href="#casos">Casos</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="tel:+56982355236">+56 9 8235 5236</a></li>
+            <li><a href="mailto:infinitum.contact@gmail.com">infinitum.contact@gmail.com</a></li>
+            <li><a href="https://instagram.com/infinitum.contacto" target="_blank" rel="noopener">@infinitum.contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Infinitum · Soluciones Informáticas</span>
+        <span>Santiago · Chile</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
