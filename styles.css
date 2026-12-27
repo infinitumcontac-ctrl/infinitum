@@ -360,7 +360,13 @@ button{font-family:inherit; cursor:pointer; border:none; background:none;}
 .link-arrow:hover svg{transform:translateX(5px);}
 
 /* ===== SERVICIOS ===== */
-.services{background:var(--white); position:relative; overflow:hidden;}
+.services{
+  background:var(--white); position:relative; overflow:hidden;
+  padding-top:clamp(56px, 6.5vw, 96px);
+  padding-bottom:clamp(56px, 6.5vw, 96px);
+}
+.services .section-head{margin-bottom:clamp(28px, 4vw, 52px);}
+.services .section-head h2{max-width:none;}
 .services::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
   background:
